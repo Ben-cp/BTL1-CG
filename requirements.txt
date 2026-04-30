@@ -1,0 +1,8 @@
+numpy
+glfw
+PyOpenGL
+trimesh
+Pillow
+matplotlib
+opencv-python
+pandas

@@ -1,0 +1,6 @@
+numpy
+glfw
+PyOpenGL
+opencv-python
+trimesh
+Pillow
